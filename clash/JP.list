@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,fanza.jp
 DOMAIN-SUFFIX,tanhuatv.site
 #UFOtable
 DOMAIN-KEYWORD,ufotable
+#Yahoo
+DOMAIN-SUFFIX,yahooapis.jp
 
 DOMAIN-SUFFIX,ana.co.jp
 DOMAIN-SUFFIX,ikyu.com
