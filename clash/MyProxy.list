@@ -47,3 +47,6 @@ DOMAIN-SUFFIX,kubernetes.io
 DOMAIN-SUFFIX,helm.sh
 DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,linux.do
+
+# 数字货币
+DOMAIN-SUFFIX,htx.com
