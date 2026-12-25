@@ -31,3 +31,6 @@ DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,tbcache.com
 DOMAIN,mazu.m.qq.com
+
+#B站
+DOMAIN,httpdns.bilivideo.com
